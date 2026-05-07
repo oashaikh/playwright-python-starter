@@ -1,0 +1,15 @@
+services:
+  test:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    volumes:
+      - .:/app
+      - pip-cache:/root/.cache/pip
+    environment:
+      - BASE_URL=${BASE_URL:-https://playwright.dev}
+    ipc: host
+    entrypoint: ["pytest"]
+
+volumes:
+  pip-cache:

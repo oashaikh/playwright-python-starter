@@ -1,0 +1,36 @@
+__pycache__/
+*.py[cod]
+*$py.class
+
+venv/
+.venv/
+env/
+
+.cache/
+.pytest_cache/
+.ruff_cache/
+
+# Playwright artifacts
+test-results/
+playwright-report/
+playwright/.cache/
+trace.zip
+videos/
+screenshots/
+
+# Reports
+report.html
+htmlcov/
+.coverage
+coverage.xml
+junit.xml
+allure-results/
+
+# Auth state captured for tests
+.auth/
+storage_state*.json
+
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

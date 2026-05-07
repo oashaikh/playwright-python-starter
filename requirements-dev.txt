@@ -1,0 +1,9 @@
+-r requirements.txt
+pytest>=8.0
+pytest-playwright>=0.6
+pytest-html>=4.1
+pytest-xdist>=3.5
+pytest-rerunfailures>=14.0
+pytest-base-url>=2.1
+python-dotenv>=1.0
+ruff>=0.5
