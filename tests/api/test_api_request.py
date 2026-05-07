@@ -29,6 +29,8 @@ def test_get_returns_200(api: APIRequestContext) -> None:
 
 @pytest.mark.smoke
 def test_post_echoes_body(api: APIRequestContext) -> None:
-    response = api.post("/post", data={"hello": "world"})
+    # `form=` sends application/x-www-form-urlencoded so httpbin echoes the
+    # values under `form`. Use `data=` for raw JSON bodies (echoed under `json`).
+    response = api.post("/post", form={"hello": "world"})
     assert response.ok
     assert response.json()["form"] == {"hello": "world"}
